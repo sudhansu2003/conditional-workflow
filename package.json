@@ -1,0 +1,9 @@
+{
+  "name": "docker-layer-cache-demo",
+  "version": "1.0.0",
+  "description": "Docker BuildKit layer caching demonstration",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
